@@ -1,0 +1,180 @@
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-intro {
+  max-width: 700px;
+
+  margin: 0 auto 45px;
+
+  text-align: center;
+}
+
+.contact-intro h3 {
+  margin: 0 0 12px;
+
+  color: var(--text);
+
+  font-size: 25px;
+}
+
+.contact-intro p {
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   CONTACT OPTIONS
+========================================= */
+
+.contact-options {
+  max-width: 850px;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.contact-option {
+  display: grid;
+
+  grid-template-columns: 50px 1fr auto;
+
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 20px 24px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 12px;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.contact-option:hover {
+  transform: translateX(5px);
+
+  border-color: var(--accent);
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #202024;
+
+  border-radius: 10px;
+
+  color: var(--accent);
+
+  font-size: 20px;
+}
+
+.contact-option h3 {
+  margin: 0 0 5px;
+
+  color: var(--text);
+
+  font-size: 17px;
+}
+
+.contact-option p {
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 13px;
+}
+
+.contact-arrow {
+  color: var(--accent);
+
+  font-size: 24px;
+}
+
+
+/* =========================================
+   SOCIAL LINKS
+========================================= */
+
+.social-links {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 30px;
+
+  margin-top: 40px;
+}
+
+.social-links a {
+  color: var(--text-muted);
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--accent-hover);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .contact-option {
+    grid-template-columns: 44px 1fr auto;
+
+    gap: 12px;
+
+    padding: 17px;
+  }
+
+  .contact-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .contact-option h3 {
+    font-size: 15px;
+  }
+
+  .contact-option p {
+    font-size: 12px;
+  }
+
+  .contact-arrow {
+    font-size: 20px;
+  }
+
+}

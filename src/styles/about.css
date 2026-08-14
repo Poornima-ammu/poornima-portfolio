@@ -1,0 +1,274 @@
+/* =========================================
+   ABOUT
+========================================= */
+
+.about-section {
+  background: var(--bg);
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.about-section .section-heading {
+  margin-bottom: 50px;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.about-content {
+  display: grid;
+
+  grid-template-columns: 1.4fr 0.8fr;
+
+  gap: 70px;
+
+  align-items: center;
+}
+
+
+/* =========================================
+   TEXT
+========================================= */
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+.about-text p {
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   STATS
+========================================= */
+
+.about-stats {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 18px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 150px;
+
+  padding: 25px;
+
+  text-align: center;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 14px;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+
+  border-color: var(--accent);
+
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.12);
+}
+
+
+/* =========================================
+   STAT NUMBER
+========================================= */
+
+.stat-number {
+  color: var(--accent);
+
+  font-size: 30px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   STAT LABEL
+========================================= */
+
+.stat-label {
+  margin-top: 8px;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   ABOUT ANIMATION
+========================================= */
+
+/*
+   Initial state
+*/
+
+.scroll-reveal:not(.show) .about-animate {
+  opacity: 0;
+
+  transform: translateY(25px);
+}
+
+
+/*
+   Visible state
+*/
+
+.scroll-reveal.show .about-animate {
+  opacity: 1;
+
+  transform: translateY(0);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+
+/* =========================================
+   ABOUT ANIMATION DELAYS
+========================================= */
+
+.scroll-reveal.show .about-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.scroll-reveal.show .about-delay-2 {
+  transition-delay: 0.25s;
+}
+
+.scroll-reveal.show .about-delay-3 {
+  transition-delay: 0.4s;
+}
+
+.scroll-reveal.show .about-delay-4 {
+  transition-delay: 0.55s;
+}
+
+.scroll-reveal.show .about-delay-5 {
+  transition-delay: 0.7s;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .about-section .section-heading {
+    margin-bottom: 40px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .about-section .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .about-content {
+    gap: 35px;
+  }
+
+  .about-text {
+    gap: 18px;
+  }
+
+  .about-text p {
+    font-size: 15.5px;
+
+    line-height: 1.7;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+  }
+
+  .stat-card {
+    min-height: 130px;
+
+    padding: 18px;
+  }
+
+  .stat-number {
+    font-size: 25px;
+  }
+
+  .stat-label {
+    font-size: 13px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  .about-stats {
+    gap: 10px;
+  }
+
+  .stat-card {
+    min-height: 115px;
+
+    padding: 14px 10px;
+  }
+
+  .stat-number {
+    font-size: 22px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+  }
+
+}

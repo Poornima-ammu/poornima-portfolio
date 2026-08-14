@@ -1,42 +1,35 @@
 import ScrollReveal from './ScrollReveal'
+import '../styles/about.css'
 
 function About() {
   return (
-
+    <ScrollReveal>
 
       <section id="about" className="about-section">
 
-        <div className="section-heading">
-
-          <p className="reveal-item reveal-1">
-            Get to know me
-          </p>
-
-          <h2 className="reveal-item reveal-2">
-            About Me
-          </h2>
-
+        <div className="section-heading about-animate about-delay-1">
+          <p>Get to know me</p>
+          <h2>About Me</h2>
         </div>
-
 
         <div className="about-content">
 
           <div className="about-text">
 
-            <p className="reveal-item reveal-3">
+            <p className="about-animate about-delay-2">
               I'm Poornima C, a Java Backend Developer and Computer Science
               graduate specializing in Spring Boot, REST APIs, Hibernate/JPA,
               and microservices-based backend architectures.
             </p>
 
-            <p className="reveal-item reveal-4">
+            <p className="about-animate about-delay-3">
               I enjoy building scalable backend services, designing clean APIs,
               working with databases, and optimizing queries. I have hands-on
               experience with technologies including MySQL, MongoDB, Redis,
               Apache Kafka, and AWS.
             </p>
 
-            <p className="reveal-item reveal-5">
+            <p className="about-animate about-delay-4">
               I have worked across multiple backend projects involving
               microservices, event-driven communication, database persistence,
               testing, and API documentation.
@@ -44,27 +37,26 @@ function About() {
 
           </div>
 
-
           <div className="about-stats">
 
-            <div className="stat-card reveal-item reveal-6">
-              <h3>8.76</h3>
-              <p>CGPA</p>
+            <div className="stat-card about-animate about-delay-2">
+              <span className="stat-number">8.76</span>
+              <span className="stat-label">CGPA</span>
             </div>
 
-            <div className="stat-card reveal-item reveal-7">
-              <h3>2026</h3>
-              <p>Graduate</p>
+            <div className="stat-card about-animate about-delay-3">
+              <span className="stat-number">2026</span>
+              <span className="stat-label">Graduate</span>
             </div>
 
-            <div className="stat-card reveal-item reveal-8">
-              <h3>4+</h3>
-              <p>Projects</p>
+            <div className="stat-card about-animate about-delay-4">
+              <span className="stat-number">4+</span>
+              <span className="stat-label">Projects</span>
             </div>
 
-            <div className="stat-card reveal-item reveal-9">
-              <h3>Java</h3>
-              <p>Backend Focus</p>
+            <div className="stat-card about-animate about-delay-5">
+              <span className="stat-number">Java</span>
+              <span className="stat-label">Backend Focus</span>
             </div>
 
           </div>
@@ -73,6 +65,7 @@ function About() {
 
       </section>
 
+    </ScrollReveal>
   )
 }
 

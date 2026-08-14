@@ -1,37 +1,51 @@
-import { useEffect, useRef, useState } from "react";
 
-function ScrollReveal({ children, className = "" }) {
-  const ref = useRef(null);
-  const [visible, setVisible] = useState(false);
+import { useEffect, useRef, useState } from 'react'
+
+function ScrollReveal({ children }) {
+
+  const ref = useRef(null)
+
+  const [visible, setVisible] = useState(false)
 
   useEffect(() => {
+
+    const element = ref.current
+
+    if (!element) return
+
     const observer = new IntersectionObserver(
       ([entry]) => {
+
         if (entry.isIntersecting) {
-          setVisible(true);
-          observer.unobserve(entry.target);
+
+          setVisible(true)
+
+          observer.unobserve(element)
+
         }
+
       },
       {
-        threshold: 0.15,
+        threshold: 0.15
       }
-    );
+    )
 
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
+    observer.observe(element)
 
-    return () => observer.disconnect();
-  }, []);
+    return () => observer.disconnect()
+
+  }, [])
 
   return (
     <div
       ref={ref}
-      className={`scroll-reveal ${visible ? "show" : ""} ${className}`}
+      className={`scroll-reveal ${visible ? 'show' : ''}`}
     >
-      {children}
+      <div className="scroll-reveal-content">
+        {children}
+      </div>
     </div>
-  );
+  )
 }
 
-export default ScrollReveal;
+export default ScrollReveal

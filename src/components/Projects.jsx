@@ -1,4 +1,5 @@
 import ScrollReveal from './ScrollReveal'
+import '../styles/projects.css'
 
 const projects = [
   {
@@ -183,38 +184,43 @@ const projects = [
     ]
   }
 ]
-
-
 function Projects() {
-  return (
 
+  return (
     <ScrollReveal>
 
-      <section id="projects" className="projects-section">
+      <section
+        id="projects"
+        className="projects-section"
+      >
 
-        <div className="section-heading">
-          <p>What I've built</p>
-          <h2>Projects</h2>
+        <div className="section-heading projects-animate projects-delay-1">
+
+          <p>
+            What I've built
+          </p>
+
+          <h2>
+            Projects
+          </h2>
+
         </div>
-
 
         <div className="projects-grid">
 
           {projects.map((project, index) => (
 
             <div
-              className="project-card"
+              className={`project-card projects-animate project-delay-${Math.min(
+                index + 2,
+                7
+              )}`}
               key={project.title}
             >
-
-              {/* Project Number */}
 
               <span className="project-number">
                 {String(index + 1).padStart(2, '0')}
               </span>
-
-
-              {/* Project Header */}
 
               <div className="project-header">
 
@@ -233,8 +239,6 @@ function Projects() {
               </div>
 
 
-              {/* Technologies */}
-
               <div className="project-technologies">
 
                 {project.technologies.map((technology) => (
@@ -247,8 +251,6 @@ function Projects() {
 
               </div>
 
-
-              {/* Highlights */}
 
               <div className="project-highlights">
 
@@ -271,8 +273,6 @@ function Projects() {
               </div>
 
 
-              {/* Buttons */}
-
               <div className="project-buttons">
 
                 <a
@@ -283,7 +283,6 @@ function Projects() {
                 >
                   GitHub
                 </a>
-
 
                 <a
                   href={project.github}
@@ -303,10 +302,9 @@ function Projects() {
         </div>
 
       </section>
-    </ScrollReveal>
 
+    </ScrollReveal>
   )
 }
-
 
 export default Projects

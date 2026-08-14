@@ -1,0 +1,404 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+:root {
+  --bg: #111114;
+  --bg-card: #18181b;
+
+  --text: #ffffff;
+  --text-muted: #a1a1aa;
+
+  --border: #27272a;
+
+  --accent: #6366f1;
+  --accent-hover: #818cf8;
+
+  --sans:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+
+  font-family: var(--sans);
+
+  color: var(--text);
+  background: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+
+  /*
+    Navbar offset for anchor navigation
+  */
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: var(--bg);
+  color: var(--text);
+
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+/* =========================================
+   ROOT
+========================================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  background: var(--bg);
+}
+
+
+/* =========================================
+   IMAGES
+========================================= */
+
+img {
+  display: block;
+
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* =========================================
+   SELECTION
+========================================= */
+
+::selection {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+main {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================
+   GLOBAL SECTION SYSTEM
+========================================= */
+
+section {
+  width: 100%;
+  max-width: 1280px;
+
+  margin: 0 auto;
+
+  padding: 65px 60px;
+
+  position: relative;
+
+  scroll-margin-top: 80px;
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading {
+  width: 100%;
+
+  margin: 0 auto 45px;
+
+  text-align: center;
+}
+
+.section-heading p {
+  margin: 0 0 8px;
+
+  color: var(--accent);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  line-height: 1.4;
+}
+
+.section-heading h2 {
+  margin: 0;
+
+  color: var(--text);
+
+  font-size: 44px;
+
+  line-height: 1.1;
+
+  font-weight: 800;
+
+  letter-spacing: -1px;
+}
+
+
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+
+.scroll-reveal {
+  width: 100%;
+
+  margin: 0;
+  padding: 0;
+
+  opacity: 0;
+
+  transform: translateY(30px);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+
+  /*
+    Prevent reveal wrapper from
+    creating unwanted horizontal overflow
+  */
+  overflow: visible;
+}
+
+.scroll-reveal.show {
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   HERO SECTION WRAPPER
+========================================= */
+
+.scroll-reveal:has(.hero) {
+  width: 100%;
+
+  min-height: calc(100vh - 80px);
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  html {
+    scroll-padding-top: 70px;
+  }
+
+
+  section {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 60px 30px;
+
+    scroll-margin-top: 70px;
+  }
+
+
+  .section-heading {
+    margin-bottom: 40px;
+  }
+
+
+  .section-heading p {
+    font-size: 14px;
+  }
+
+
+  .section-heading h2 {
+    font-size: 40px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  html {
+    scroll-padding-top: 70px;
+  }
+
+
+  section {
+    width: 100%;
+    max-width: 100%;
+
+    margin: 0;
+
+    padding: 50px 20px;
+
+    scroll-margin-top: 70px;
+  }
+
+
+  /* -----------------------------------------
+     SECTION HEADING
+  ----------------------------------------- */
+
+  .section-heading {
+    width: 100%;
+
+    margin-bottom: 35px;
+
+    text-align: center;
+  }
+
+
+  .section-heading p {
+    margin-bottom: 7px;
+
+    font-size: 13px;
+  }
+
+
+  .section-heading h2 {
+    font-size: 34px;
+
+    letter-spacing: -0.5px;
+  }
+
+
+  /* -----------------------------------------
+     HERO WRAPPER
+  ----------------------------------------- */
+
+  .scroll-reveal:has(.hero) {
+    min-height: calc(100vh - 70px);
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  section {
+    padding: 45px 16px;
+  }
+
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+
+  .section-heading p {
+    font-size: 12px;
+  }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .scroll-reveal {
+    opacity: 1;
+
+    transform: none;
+
+    transition: none;
+  }
+
+}

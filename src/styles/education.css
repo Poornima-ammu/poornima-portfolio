@@ -1,0 +1,298 @@
+/* =========================================
+   EDUCATION
+========================================= */
+
+.education-section {
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+
+
+/* =========================================
+   EDUCATION LIST
+========================================= */
+
+.education-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+
+/* =========================================
+   EDUCATION CARD
+========================================= */
+
+.education-card {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: 70px 1fr auto;
+
+  align-items: center;
+
+  gap: 25px;
+
+  padding: 30px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(24, 24, 27, 0.96),
+      rgba(17, 17, 20, 0.96)
+    );
+
+  border: 1px solid var(--border);
+
+  border-radius: 20px;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(99, 102, 241, 0.55);
+
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================================
+   NUMBER
+========================================= */
+
+.education-number {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: rgba(99, 102, 241, 0.1);
+
+  border: 1px solid rgba(99, 102, 241, 0.25);
+
+  color: var(--accent);
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.education-main h3 {
+  margin: 0 0 8px;
+
+  color: var(--text);
+
+  font-size: 20px;
+}
+
+.education-main h4 {
+  margin: 0 0 8px;
+
+  color: var(--accent);
+
+  font-size: 15px;
+
+  font-weight: 600;
+}
+
+.education-main p {
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   DETAILS
+========================================= */
+
+.education-details {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  gap: 8px;
+}
+
+.education-details span {
+  color: var(--text-muted);
+
+  font-size: 13px;
+}
+
+.education-details strong {
+  color: var(--accent);
+
+  font-size: 15px;
+}
+
+
+/* =========================================
+   EDUCATION ANIMATION
+========================================= */
+
+/*
+   Initial state
+*/
+
+.scroll-reveal:not(.show) .education-animate {
+  opacity: 0;
+
+  transform: translateY(25px);
+}
+
+
+/*
+   Visible state
+*/
+
+.scroll-reveal.show .education-animate {
+  opacity: 1;
+
+  transform: translateY(0);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+
+/* =========================================
+   ANIMATION DELAYS
+========================================= */
+
+.scroll-reveal.show .education-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.scroll-reveal.show .education-delay-2 {
+  transition-delay: 0.25s;
+}
+
+.scroll-reveal.show .education-delay-3 {
+  transition-delay: 0.4s;
+}
+
+.scroll-reveal.show .education-delay-4 {
+  transition-delay: 0.55s;
+}
+
+.scroll-reveal.show .education-delay-5 {
+  transition-delay: 0.7s;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .education-card {
+    grid-template-columns: 60px 1fr;
+
+    gap: 20px;
+  }
+
+  .education-details {
+    grid-column: 2;
+
+    align-items: flex-start;
+
+    flex-direction: row;
+
+    gap: 20px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .education-section {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .education-card {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+
+    padding: 24px;
+
+    border-radius: 17px;
+  }
+
+  .education-number {
+    width: 45px;
+    height: 45px;
+  }
+
+  .education-main h3 {
+    font-size: 18px;
+
+    line-height: 1.4;
+  }
+
+  .education-main h4 {
+    font-size: 14px;
+
+    line-height: 1.5;
+  }
+
+  .education-details {
+    grid-column: auto;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 6px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  .education-card {
+    padding: 20px;
+  }
+
+  .education-main h3 {
+    font-size: 17px;
+  }
+
+}

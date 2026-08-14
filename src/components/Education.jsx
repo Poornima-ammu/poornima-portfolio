@@ -1,6 +1,8 @@
 import ScrollReveal from './ScrollReveal'
+import '../styles/education.css'
 
 function Education() {
+
   const education = [
     {
       degree: 'B.E. Computer Science Engineering',
@@ -8,53 +10,82 @@ function Education() {
         'East Point College of Engineering & Technology',
       location: 'Bengaluru',
       period: '2022 – 2026',
-      score: 'CGPA: 8.76 / 10'
+      score: 'CGPA: 8.76 / 10',
     },
+
     {
       degree: 'Pre-University (PCMB)',
-      institution: 'Mahila Samaja PU College',
+      institution:
+        'Mahila Samaja PU College',
       location: 'Kolar',
       period: '2020 – 2022',
-      score: '91%'
-    }
+      score: '91%',
+    },
   ]
 
   return (
-        <ScrollReveal>
+    <ScrollReveal>
 
-    <section id="education" className="education-section">
+      <section
+        id="education"
+        className="education-section"
+      >
 
-      <div className="section-heading">
-        <p>My academic background</p>
-        <h2>Education</h2>
-      </div>
+        <div className="section-heading education-animate education-delay-1">
+          <p>My academic background</p>
+          <h2>Education</h2>
+        </div>
 
-      <div className="education-list">
+        <div className="education-list">
 
-        {education.map((item) => (
-          <div className="education-card" key={item.degree}>
+          {education.map((item, index) => (
 
-            <div className="education-main">
-              <h3>{item.degree}</h3>
+            <div
+              className={`education-card education-animate education-delay-${index + 2}`}
+              key={item.degree}
+            >
 
-              <h4>{item.institution}</h4>
+              <div className="education-number">
+                0{index + 1}
+              </div>
 
-              <p>{item.location}</p>
+              <div className="education-main">
+
+                <h3>
+                  {item.degree}
+                </h3>
+
+                <h4>
+                  {item.institution}
+                </h4>
+
+                <p>
+                  📍 {item.location}
+                </p>
+
+              </div>
+
+              <div className="education-details">
+
+                <span>
+                  {item.period}
+                </span>
+
+                <strong>
+                  {item.score}
+                </strong>
+
+              </div>
+
             </div>
 
-            <div className="education-details">
-              <span>{item.period}</span>
-              <strong>{item.score}</strong>
-            </div>
+          ))}
 
-          </div>
-        ))}
+        </div>
 
-      </div>
+      </section>
 
-    </section>
-        </ScrollReveal>
-
+    </ScrollReveal>
   )
 }
 

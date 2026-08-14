@@ -1,0 +1,407 @@
+/* =========================================
+   PROJECTS
+========================================= */
+
+.projects-section {
+  background: var(--bg);
+}
+
+
+/* =========================================
+   PROJECT GRID
+========================================= */
+
+.projects-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 24px;
+}
+
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+
+.project-card {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  padding: 32px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+
+  border-color: var(--accent);
+
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================
+   PROJECT NUMBER
+========================================= */
+
+.project-number {
+  position: absolute;
+
+  top: 22px;
+  right: 25px;
+
+  color: #3f3f46;
+
+  font-size: 45px;
+
+  font-weight: 800;
+
+  line-height: 1;
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.project-header {
+  position: relative;
+
+  z-index: 1;
+}
+
+.project-category {
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  color: var(--accent);
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+.project-header h3 {
+  margin: 0 50px 14px 0;
+
+  color: var(--text);
+
+  font-size: 24px;
+
+  line-height: 1.3;
+}
+
+.project-header p {
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   TECHNOLOGIES
+========================================= */
+
+.project-technologies {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-top: 25px;
+}
+
+.project-technologies span {
+  padding: 6px 10px;
+
+  color: #d4d4d8;
+
+  background: #202024;
+
+  border: 1px solid var(--border);
+
+  border-radius: 6px;
+
+  font-size: 11px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.project-technologies span:hover {
+  color: var(--accent-hover);
+
+  border-color: var(--accent);
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   HIGHLIGHTS
+========================================= */
+
+.project-highlights {
+  margin-top: 28px;
+}
+
+.project-highlights h4 {
+  margin: 0 0 14px;
+
+  color: var(--text);
+
+  font-size: 15px;
+}
+
+.project-highlights ul {
+  margin: 0;
+
+  padding-left: 18px;
+
+  color: var(--text-muted);
+}
+
+.project-highlights li {
+  margin-bottom: 9px;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+.project-highlights li::marker {
+  color: var(--accent);
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.project-buttons {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: auto;
+
+  padding-top: 30px;
+}
+
+.project-btn {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 40px;
+
+  padding: 0 17px;
+
+  border-radius: 7px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.project-btn:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   PRIMARY BUTTON
+========================================= */
+
+.primary-project-btn {
+  background: var(--accent);
+
+  color: #ffffff;
+}
+
+.primary-project-btn:hover {
+  background: var(--accent-hover);
+}
+
+
+/* =========================================
+   SECONDARY BUTTON
+========================================= */
+
+.secondary-project-btn {
+  background: transparent;
+
+  color: var(--text-muted);
+
+  border: 1px solid var(--border);
+}
+
+.secondary-project-btn:hover {
+  color: var(--accent-hover);
+
+  border-color: var(--accent);
+}
+
+
+/* =========================================
+   PROJECT SCROLL ANIMATION
+========================================= */
+
+/*
+   Initial state
+*/
+
+.scroll-reveal:not(.show) .projects-animate {
+  opacity: 0;
+
+  transform: translateY(30px);
+}
+
+
+/*
+   Visible state
+*/
+
+.scroll-reveal.show .projects-animate {
+  opacity: 1;
+
+  transform: translateY(0);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+
+/* =========================================
+   PROJECT ANIMATION DELAYS
+========================================= */
+
+.scroll-reveal.show .projects-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.scroll-reveal.show .project-delay-2 {
+  transition-delay: 0.25s;
+}
+
+.scroll-reveal.show .project-delay-3 {
+  transition-delay: 0.4s;
+}
+
+.scroll-reveal.show .project-delay-4 {
+  transition-delay: 0.55s;
+}
+
+.scroll-reveal.show .project-delay-5 {
+  transition-delay: 0.7s;
+}
+
+.scroll-reveal.show .project-delay-6 {
+  transition-delay: 0.85s;
+}
+
+.scroll-reveal.show .project-delay-7 {
+  transition-delay: 1s;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .project-card {
+    padding: 25px 20px;
+  }
+
+  .project-number {
+    top: 18px;
+
+    right: 18px;
+
+    font-size: 35px;
+  }
+
+  .project-header h3 {
+    font-size: 21px;
+  }
+
+  .project-buttons {
+    flex-direction: column;
+  }
+
+  .project-btn {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  .project-card {
+    padding: 22px 16px;
+  }
+
+  .project-header h3 {
+    font-size: 19px;
+  }
+
+}

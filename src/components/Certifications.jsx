@@ -1,5 +1,8 @@
 import ScrollReveal from './ScrollReveal'
+import '../styles/certifications.css'
+
 function Certifications() {
+
   const certifications = [
     'Java Foundations – Oracle',
     'Data Structures & Algorithms using Java',
@@ -14,55 +17,96 @@ function Certifications() {
   ]
 
   return (
-        <ScrollReveal>
+    <ScrollReveal>
 
-    <section
-      id="certifications"
-      className="certifications-section"
-    >
-      <div className="section-heading">
-        <p>Credentials & achievements</p>
-        <h2>Certifications</h2>
-      </div>
+      <section
+        id="certifications"
+        className="certifications-section"
+      >
 
-      <div className="certifications-grid">
+        <div className="section-heading certifications-animate certifications-delay-1">
 
-        <div className="credential-card">
-          <h3>Certifications</h3>
+          <p>
+            Credentials & achievements
+          </p>
 
-          <div className="credential-list">
-            {certifications.map((certification) => (
-              <div
-                className="credential-item"
-                key={certification}
-              >
-                <span className="credential-dot"></span>
-                <p>{certification}</p>
-              </div>
-            ))}
-          </div>
+          <h2>
+            Certifications
+          </h2>
+
         </div>
 
-        <div className="credential-card">
-          <h3>Achievements</h3>
 
-          <div className="credential-list">
-            {achievements.map((achievement) => (
-              <div
-                className="credential-item"
-                key={achievement}
-              >
-                <span className="credential-dot"></span>
-                <p>{achievement}</p>
-              </div>
-            ))}
+        <div className="certifications-grid">
+
+          {/* Certifications */}
+
+          <div className="credential-card certifications-animate certification-delay-2">
+
+            <h3>
+              Certifications
+            </h3>
+
+            <div className="credential-list">
+
+              {certifications.map((certification) => (
+
+                <div
+                  className="credential-item"
+                  key={certification}
+                >
+
+                  <span className="credential-dot"></span>
+
+                  <p>
+                    {certification}
+                  </p>
+
+                </div>
+
+              ))}
+
+            </div>
+
           </div>
+
+
+          {/* Achievements */}
+
+          <div className="credential-card certifications-animate certification-delay-3">
+
+            <h3>
+              Achievements
+            </h3>
+
+            <div className="credential-list">
+
+              {achievements.map((achievement) => (
+
+                <div
+                  className="credential-item"
+                  key={achievement}
+                >
+
+                  <span className="credential-dot"></span>
+
+                  <p>
+                    {achievement}
+                  </p>
+
+                </div>
+
+              ))}
+
+            </div>
+
+          </div>
+
         </div>
 
-      </div>
-    </section>
-        </ScrollReveal>
+      </section>
 
+    </ScrollReveal>
   )
 }
 

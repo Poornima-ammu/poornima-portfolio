@@ -1,0 +1,278 @@
+/* =========================================
+   EXPERIENCE
+========================================= */
+
+.experience-section {
+  background: var(--bg);
+}
+
+
+/* =========================================
+   EXPERIENCE CARD
+========================================= */
+
+.experience-card {
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  padding: 40px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 16px;
+
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  border-color: var(--accent);
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.experience-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  gap: 30px;
+}
+
+.experience-header h3 {
+  margin: 0;
+
+  color: var(--text);
+
+  font-size: 24px;
+}
+
+.experience-header h4 {
+  margin: 8px 0 0;
+
+  color: var(--accent);
+
+  font-size: 17px;
+}
+
+.experience-date {
+  flex-shrink: 0;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   LOCATION
+========================================= */
+
+.experience-location {
+  margin: 12px 0 25px;
+
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   POINTS
+========================================= */
+
+.experience-points {
+  margin: 0;
+
+  padding-left: 20px;
+
+  color: var(--text-muted);
+}
+
+.experience-points li {
+  margin-bottom: 14px;
+
+  line-height: 1.7;
+}
+
+.experience-points li::marker {
+  color: var(--accent);
+}
+
+
+/* =========================================
+   TECHNOLOGIES
+========================================= */
+
+.experience-tech {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin-top: 30px;
+}
+
+.experience-tech span {
+  padding: 7px 12px;
+
+  background: #202024;
+
+  border: 1px solid var(--border);
+
+  border-radius: 6px;
+
+  color: #d4d4d8;
+
+  font-size: 12px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.experience-tech span:hover {
+  color: var(--accent-hover);
+
+  border-color: var(--accent);
+
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   EXPERIENCE ANIMATION
+========================================= */
+
+/*
+   Initial state
+*/
+
+.scroll-reveal:not(.show) .experience-animate {
+  opacity: 0;
+
+  transform: translateY(25px);
+}
+
+
+/*
+   Visible state
+*/
+
+.scroll-reveal.show .experience-animate {
+  opacity: 1;
+
+  transform: translateY(0);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+
+/* =========================================
+   ANIMATION DELAYS
+========================================= */
+
+.scroll-reveal.show .experience-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.scroll-reveal.show .experience-delay-2 {
+  transition-delay: 0.25s;
+}
+
+.scroll-reveal.show .experience-delay-3 {
+  transition-delay: 0.4s;
+}
+
+.scroll-reveal.show .experience-delay-4 {
+  transition-delay: 0.55s;
+}
+
+.scroll-reveal.show .experience-delay-5 {
+  transition-delay: 0.7s;
+}
+
+.scroll-reveal.show .experience-delay-6 {
+  transition-delay: 0.85s;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+  .experience-card {
+    padding: 25px 20px;
+  }
+
+  .experience-header {
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .experience-header h3 {
+    font-size: 20px;
+  }
+
+  .experience-date {
+    font-size: 13px;
+  }
+
+  .experience-points {
+    padding-left: 18px;
+  }
+
+  .experience-points li {
+    line-height: 1.65;
+  }
+
+  .experience-tech {
+    gap: 8px;
+
+    margin-top: 25px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  .experience-card {
+    padding: 22px 16px;
+  }
+
+  .experience-header h3 {
+    font-size: 18px;
+  }
+
+  .experience-header h4 {
+    font-size: 15px;
+  }
+
+}
