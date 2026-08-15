@@ -1,8 +1,6 @@
 # Poornima C — Java Backend Developer Portfolio
 
-A modern, responsive personal portfolio website built with React.js and Vite to showcase my skills, professional experience, projects, education, certifications, and achievements.
-
-The portfolio is designed with a clean dark theme, responsive layouts, smooth animations, and interactive sections for desktop, tablet, and mobile devices.
+A modern, responsive personal portfolio website built with React.js and Vite to showcase my technical skills, professional experience, projects, education, certifications, and achievements.
 
 ---
 
@@ -17,16 +15,7 @@ https://poornima-portfolio-ten.vercel.app/
 
 I'm Poornima C, a Computer Science graduate and Java Backend Developer focused on building scalable, reliable, and maintainable backend applications.
 
-My primary areas of interest include:
-
-- Core Java
-- Spring Boot
-- REST APIs
-- Hibernate / JPA
-- Microservices
-- SQL and Database Design
-- Apache Kafka
-- Backend System Design
+I specialize in Java and Spring-based backend development, with hands-on experience in REST APIs, Hibernate/JPA, databases, microservices, and asynchronous communication.
 
 I enjoy designing clean APIs, implementing business logic, working with databases, and building backend systems using modern Java technologies.
 
@@ -35,24 +24,27 @@ I enjoy designing clean APIs, implementing business logic, working with database
 ## 🚀 Features
 
 - Fully responsive design
-- Mobile-friendly navigation
-- Dark-themed modern UI
+- Desktop, tablet, and mobile support
+- Responsive navigation menu
 - Smooth scrolling
 - Scroll reveal animations
-- Interactive navigation menu
-- Responsive project cards
+- Interactive hover effects
 - Skills visualization
-- Experience section
+- Professional experience section
+- Project showcase
 - Education section
 - Certifications and achievements
 - Contact section
 - Resume download
 - GitHub project links
-- Responsive across desktop, tablet, and mobile devices
+- Mobile-friendly layouts
+- Modern dark-themed UI
 
 ---
 
 ## 🛠️ Tech Stack
+
+Technologies used to build this portfolio:
 
 ### Frontend
 
@@ -60,21 +52,37 @@ I enjoy designing clean APIs, implementing business logic, working with database
 - JavaScript
 - HTML5
 - CSS3
+
+### Build Tool
+
 - Vite
 
-### Backend Technologies
+### Development Tools
+
+- Git
+- GitHub
+- VS Code
+
+### Deployment
+
+- Vercel
+
+---
+
+## 💻 Technical Skills
+
+### Backend Development
 
 - Java
 - Spring Boot
 - Spring MVC
 - REST APIs
-- Hibernate
-- JPA
+- Hibernate / JPA
 - Servlets
 - JSP
 - Microservices
 
-### Databases
+### Database & Persistence
 
 - MySQL
 - MongoDB
@@ -89,12 +97,15 @@ I enjoy designing clean APIs, implementing business logic, working with database
 - AWS EC2
 - AWS S3
 
-### Testing & Tools
+### Testing & API Tools
 
 - JUnit
 - Mockito
 - Postman
 - Swagger / OpenAPI
+
+### Build & Development Tools
+
 - Maven
 - Git
 - GitHub
@@ -104,63 +115,13 @@ I enjoy designing clean APIs, implementing business logic, working with database
 
 ---
 
-## 📂 Portfolio Sections
+# 🚀 Projects
 
-The portfolio contains the following sections:
+## 1. Merchant Management System
 
-### 🏠 Home
+A Spring Boot microservices-based merchant management application providing REST APIs for merchant creation and lookup.
 
-Introduction and quick access to projects, contact information, and resume.
-
-### 👤 About
-
-A brief introduction covering my background, technical interests, and backend development focus.
-
-### 💻 Skills
-
-Technical skills organized into categories such as:
-
-- Backend Development
-- Database & Caching
-- Messaging & Cloud
-- Testing & Tools
-
-### 💼 Experience
-
-My professional experience as a Full Stack Java Developer Intern at Besant Technologies.
-
-### 🚀 Projects
-
-Featured projects including:
-
-1. Merchant Management System
-2. Admin Portal
-3. BugHunter
-4. Inventory Management System
-5. CodeArena
-6. Bank Management System
-
-### 🎓 Education
-
-Academic background and qualifications.
-
-### 🏆 Certifications & Achievements
-
-Certifications, coding platform achievements, and volunteering experience.
-
-### 📩 Contact
-
-Contact information and a form for getting in touch.
-
----
-
-## 🚀 Featured Projects
-
-### 1. Merchant Management System
-
-A Spring Boot microservices-based application for merchant management.
-
-**Technologies:**
+### Technologies
 
 - Java
 - Spring Boot
@@ -172,21 +133,25 @@ A Spring Boot microservices-based application for merchant management.
 - RestTemplate
 - Swagger
 
-**Key Features:**
+### Key Highlights
 
-- Merchant CRUD operations
-- Layered architecture
-- Service discovery using Eureka
-- Inter-service communication
-- REST API documentation
+- Implemented Controller-Service-Repository architecture.
+- Built CRUD persistence using Spring Data JPA and Hibernate.
+- Integrated Eureka for service discovery.
+- Implemented inter-service communication using OpenFeign and RestTemplate.
+- Documented REST APIs using Swagger/OpenAPI.
+
+### GitHub
+
+https://github.com/Poornima-ammu/Merchant-Management-System
 
 ---
 
-### 2. Admin Portal
+## 2. Admin Portal
 
-A Spring Boot microservices-based Admin Portal integrated with the Merchant Management System.
+A Spring Boot microservices-based Admin Portal developed to communicate with the Merchant Management System.
 
-**Technologies:**
+### Technologies
 
 - Java
 - Spring Boot
@@ -195,23 +160,30 @@ A Spring Boot microservices-based Admin Portal integrated with the Merchant Mana
 - Eureka
 - OpenFeign
 - RestTemplate
+- REST APIs
 - Swagger
 
-**Key Features:**
+### Key Highlights
 
-- Admin management APIs
-- Merchant integration
-- Service-to-service communication
-- Eureka service discovery
-- Layered architecture
+- Implemented Admin Management APIs.
+- Integrated Merchant Management functionality.
+- Implemented inter-service communication using RestTemplate.
+- Implemented inter-service communication using OpenFeign.
+- Registered services with Eureka for service discovery.
+- Implemented layered architecture using Spring Data JPA and MySQL.
+- Documented REST APIs using Swagger.
+
+### GitHub
+
+https://github.com/Poornima-ammu/Admin-Portal
 
 ---
 
-### 3. BugHunter
+## 3. BugHunter
 
-A Spring Boot backend application designed for bug management with Kafka-based asynchronous communication.
+A Spring Boot backend application using layered architecture and Apache Kafka for asynchronous bug-status communication.
 
-**Technologies:**
+### Technologies
 
 - Java
 - Spring Boot
@@ -222,22 +194,25 @@ A Spring Boot backend application designed for bug management with Kafka-based a
 - Postman
 - JIRA
 
-**Key Features:**
+### Key Highlights
 
-- REST APIs
-- CRUD operations
-- Kafka-based asynchronous events
-- Input validation
-- Custom exception handling
-- API testing using Postman
+- Built REST APIs using Controller-Service-Repository architecture.
+- Implemented CRUD persistence using Hibernate/JPA and MySQL.
+- Used Apache Kafka for asynchronous bug-status events.
+- Added input validation and custom exception handling.
+- Created structured Postman test cases and API documentation.
+
+### GitHub
+
+https://github.com/Poornima-ammu/BugHunter
 
 ---
 
-### 4. Inventory Management System
+## 4. Inventory Management System
 
-An enterprise inventory management application for managing products, suppliers, warehouses, purchasing, sales, and inventory.
+An enterprise inventory management application designed to manage products, suppliers, warehouses, purchase orders, sales operations, and inventory tracking.
 
-**Technologies:**
+### Technologies
 
 - Java
 - Spring Boot
@@ -250,23 +225,25 @@ An enterprise inventory management application for managing products, suppliers,
 - JUnit
 - Mockito
 
-**Key Features:**
+### Key Highlights
 
-- Product management
-- Supplier management
-- Warehouse management
-- Purchase order management
-- Inventory tracking
-- REST APIs
-- Unit testing
+- Designed backend modules for product, supplier, warehouse, purchase, and inventory management.
+- Implemented REST APIs using Spring Boot and layered architecture.
+- Used Spring Data JPA and Hibernate for database persistence.
+- Implemented service-to-service communication using OpenFeign.
+- Added validation and unit testing using JUnit and Mockito.
+
+### GitHub
+
+https://github.com/Poornima-ammu/Inventory-Management-System
 
 ---
 
-### 5. CodeArena
+## 5. CodeArena
 
-A LeetCode-inspired online coding platform built using Java web technologies.
+A LeetCode-inspired online coding platform built using Java web technologies with authentication, problem management, submissions, and automated code execution.
 
-**Technologies:**
+### Technologies
 
 - Java
 - Servlets
@@ -277,44 +254,98 @@ A LeetCode-inspired online coding platform built using Java web technologies.
 - BCrypt
 - Tomcat
 
-**Key Features:**
+### Key Highlights
 
-- User authentication
-- Secure BCrypt password hashing
-- Problem management
-- Code submissions
-- Automated verdict evaluation
-- Server-side Java code execution
-- Database persistence
+- Implemented secure BCrypt authentication and session management.
+- Built a server-side Java code execution engine using ProcessBuilder.
+- Implemented automated verdict evaluation for submissions.
+- Used Servlets and JSP for dynamic web modules.
+- Designed database persistence using Hibernate ORM and MySQL.
+
+### GitHub
+
+https://github.com/Poornima-ammu/Codearena
 
 ---
 
-### 6. Bank Management System
+## 6. Bank Management System
 
-A Java backend banking application implementing core banking operations.
+A Java backend banking application implementing account management, deposits, withdrawals, balance tracking, and transaction history.
 
-**Technologies:**
+### Technologies
 
 - Core Java
 - JDBC
-- MySQL
 - DAO Pattern
 - MVC
+- MySQL
 
-**Key Features:**
+### Key Highlights
 
-- Account management
-- Deposits
-- Withdrawals
-- Balance management
-- Transaction history
-- JDBC transactions
-- Commit and rollback
-- Database indexing
+- Implemented account management and core banking operations.
+- Used DAO and MVC architecture for separation of concerns.
+- Implemented JDBC commit and rollback for fund transfers.
+- Optimized balance and transaction-history queries using indexes.
+
+### GitHub
+
+https://github.com/Poornima-ammu/JDBC_Projects/tree/main/bank_app
 
 ---
 
-## 📁 Project Structure
+# 💼 Experience
+
+## Full Stack Java Developer Intern
+
+**Besant Technologies**
+
+**Feb 2026 – Jul 2026**  
+Bengaluru, India
+
+### Responsibilities
+
+- Designed and developed backend modules using Core Java.
+- Worked with Collections and Multithreading.
+- Implemented persistence using Hibernate/JPA.
+- Built RESTful endpoints using GET, POST, PUT, and DELETE operations.
+- Worked with JSON processing and Servlet/JSP modules.
+- Validated REST endpoints using Postman.
+- Participated in code reviews and root-cause debugging.
+- Tracked technical tasks using JIRA.
+- Worked across the Agile software development lifecycle.
+
+---
+
+# 🎓 Education
+
+## Bachelor of Engineering — Computer Science
+
+**East Point College of Engineering and Technology**
+
+**2022 – 2026**
+
+**CGPA: 8.54**
+
+---
+
+# 🏆 Certifications & Achievements
+
+## Certifications
+
+- Java Foundations — Oracle
+- Data Structures & Algorithms using Java
+- Database Foundations — Oracle
+- Introduction to HTML
+
+## Achievements
+
+- HackerRank 4-Star Silver — Java Problem Solving
+- HackerEarth 2-Star — Basic Programming
+- Volunteer — Yuvaka Sangha NGO
+
+---
+
+# 📁 Project Structure
 
 ```text
 poornima-portfolio/
@@ -324,7 +355,6 @@ poornima-portfolio/
 │       └── Poornima_Java_Developer.pdf
 │
 ├── src/
-│   │
 │   ├── components/
 │   │   ├── About.jsx
 │   │   ├── Certifications.jsx
