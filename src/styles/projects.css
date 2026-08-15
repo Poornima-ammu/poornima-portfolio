@@ -3,6 +3,7 @@
 ========================================= */
 
 .projects-section {
+  width: 100%;
   background: var(--bg);
 }
 
@@ -14,9 +15,11 @@
 .projects-grid {
   display: grid;
 
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
   gap: 24px;
+
+  width: 100%;
 }
 
 
@@ -28,8 +31,9 @@
   position: relative;
 
   display: flex;
-
   flex-direction: column;
+
+  min-width: 0;
 
   padding: 32px;
 
@@ -38,8 +42,6 @@
   border: 1px solid var(--border);
 
   border-radius: 16px;
-
-  overflow: hidden;
 
   transition:
     transform 0.3s ease,
@@ -255,10 +257,14 @@
   background: var(--accent);
 
   color: #ffffff;
+
+  border: 1px solid var(--accent);
 }
 
 .primary-project-btn:hover {
   background: var(--accent-hover);
+
+  border-color: var(--accent-hover);
 }
 
 
@@ -282,69 +288,6 @@
 
 
 /* =========================================
-   PROJECT SCROLL ANIMATION
-========================================= */
-
-/*
-   Initial state
-*/
-
-.scroll-reveal:not(.show) .projects-animate {
-  opacity: 0;
-
-  transform: translateY(30px);
-}
-
-
-/*
-   Visible state
-*/
-
-.scroll-reveal.show .projects-animate {
-  opacity: 1;
-
-  transform: translateY(0);
-
-  transition:
-    opacity 0.7s ease,
-    transform 0.7s ease;
-}
-
-
-/* =========================================
-   PROJECT ANIMATION DELAYS
-========================================= */
-
-.scroll-reveal.show .projects-delay-1 {
-  transition-delay: 0.1s;
-}
-
-.scroll-reveal.show .project-delay-2 {
-  transition-delay: 0.25s;
-}
-
-.scroll-reveal.show .project-delay-3 {
-  transition-delay: 0.4s;
-}
-
-.scroll-reveal.show .project-delay-4 {
-  transition-delay: 0.55s;
-}
-
-.scroll-reveal.show .project-delay-5 {
-  transition-delay: 0.7s;
-}
-
-.scroll-reveal.show .project-delay-6 {
-  transition-delay: 0.85s;
-}
-
-.scroll-reveal.show .project-delay-7 {
-  transition-delay: 1s;
-}
-
-
-/* =========================================
    TABLET
 ========================================= */
 
@@ -352,6 +295,12 @@
 
   .projects-grid {
     grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+  .project-card {
+    padding: 28px;
   }
 
 }
@@ -363,8 +312,18 @@
 
 @media (max-width: 600px) {
 
+  .projects-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
   .project-card {
+    width: 100%;
+
     padding: 25px 20px;
+
+    border-radius: 15px;
   }
 
   .project-number {
@@ -377,10 +336,44 @@
 
   .project-header h3 {
     font-size: 21px;
+
+    line-height: 1.35;
+  }
+
+  .project-header p {
+    font-size: 13px;
+
+    line-height: 1.65;
+  }
+
+  .project-technologies {
+    gap: 7px;
+
+    margin-top: 20px;
+  }
+
+  .project-technologies span {
+    font-size: 10px;
+
+    padding: 6px 9px;
+  }
+
+  .project-highlights {
+    margin-top: 23px;
+  }
+
+  .project-highlights li {
+    font-size: 12px;
+
+    line-height: 1.6;
   }
 
   .project-buttons {
     flex-direction: column;
+
+    gap: 9px;
+
+    padding-top: 25px;
   }
 
   .project-btn {
@@ -402,6 +395,12 @@
 
   .project-header h3 {
     font-size: 19px;
+
+    margin-right: 40px;
+  }
+
+  .project-header p {
+    font-size: 12px;
   }
 
 }

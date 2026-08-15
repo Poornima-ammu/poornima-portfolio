@@ -184,6 +184,7 @@ const projects = [
     ]
   }
 ]
+
 function Projects() {
 
   return (
@@ -194,7 +195,7 @@ function Projects() {
         className="projects-section"
       >
 
-        <div className="section-heading projects-animate projects-delay-1">
+        <div className="section-heading">
 
           <p>
             What I've built
@@ -206,21 +207,20 @@ function Projects() {
 
         </div>
 
+
         <div className="projects-grid">
 
           {projects.map((project, index) => (
 
             <div
-              className={`project-card projects-animate project-delay-${Math.min(
-                index + 2,
-                7
-              )}`}
+              className="project-card"
               key={project.title}
             >
 
               <span className="project-number">
                 {String(index + 1).padStart(2, '0')}
               </span>
+
 
               <div className="project-header">
 
