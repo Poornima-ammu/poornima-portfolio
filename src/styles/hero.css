@@ -15,7 +15,18 @@
 
   padding-top: 80px;
   padding-bottom: 80px;
+}
 
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.hero-content {
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 0 auto;
 }
 
 
@@ -42,7 +53,7 @@
 .hero h1 {
   max-width: 900px;
 
-  margin: 0;
+  margin: 0 auto;
 
   color: var(--text);
 
@@ -115,11 +126,14 @@
   font-size: 14px;
   font-weight: 600;
 
+  white-space: nowrap;
+
   transition:
     transform 0.3s ease,
     background 0.3s ease,
     border-color 0.3s ease,
-    color 0.3s ease;
+    color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 
@@ -141,6 +155,8 @@
   border-color: var(--accent-hover);
 
   transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25);
 }
 
 
@@ -162,6 +178,8 @@
   border-color: var(--accent);
 
   transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.12);
 }
 
 
@@ -198,11 +216,14 @@
   transition:
     color 0.3s ease,
     border-color 0.3s ease,
-    transform 0.3s ease;
+    transform 0.3s ease,
+    background 0.3s ease;
 }
 
 .hero-tech span:hover {
   color: var(--accent-hover);
+
+  background: #1f1f25;
 
   border-color: var(--accent);
 
@@ -222,25 +243,31 @@
   animation: heroFadeUp 0.7s ease forwards;
 }
 
+
 .hero-delay-1 {
   animation-delay: 0.1s;
 }
+
 
 .hero-delay-2 {
   animation-delay: 0.25s;
 }
 
+
 .hero-delay-3 {
   animation-delay: 0.4s;
 }
+
 
 .hero-delay-4 {
   animation-delay: 0.55s;
 }
 
+
 .hero-delay-5 {
   animation-delay: 0.7s;
 }
+
 
 @keyframes heroFadeUp {
 
@@ -266,11 +293,18 @@
     padding-bottom: 60px;
   }
 
+
+  .hero-content {
+    max-width: 750px;
+  }
+
+
   .hero h1 {
     font-size: clamp(48px, 8vw, 72px);
 
     letter-spacing: -3px;
   }
+
 
   .hero-description {
     max-width: 620px;
@@ -288,18 +322,26 @@
 @media (max-width: 600px) {
 
   .hero {
+
     /*
-      Navbar is approximately 70px.
-      Do not vertically center the content,
-      otherwise it can move underneath the navbar.
+      Keep the Hero content below the navbar.
+      Natural height prevents sections from
+      overlapping on small screens.
     */
 
-    min-height: calc(100vh - 70px);
+    min-height: auto;
 
     justify-content: flex-start;
 
-    padding-top: 80px;
+    padding-top: 75px;
     padding-bottom: 50px;
+  }
+
+
+  .hero-content {
+    width: 100%;
+
+    max-width: 100%;
   }
 
 
@@ -321,6 +363,7 @@
   ----------------------------------------- */
 
   .hero h1 {
+
     max-width: 100%;
 
     font-size: clamp(40px, 12vw, 58px);
@@ -329,6 +372,7 @@
 
     letter-spacing: -2px;
   }
+
 
   .hero h1 span {
     display: block;
@@ -340,6 +384,7 @@
   ----------------------------------------- */
 
   .hero-description {
+
     max-width: 100%;
 
     margin-top: 22px;
@@ -355,6 +400,7 @@
   ----------------------------------------- */
 
   .hero-buttons {
+
     width: 100%;
 
     flex-direction: column;
@@ -364,8 +410,10 @@
     margin-top: 28px;
   }
 
+
   .primary-btn,
   .secondary-btn {
+
     width: 100%;
 
     max-width: 290px;
@@ -379,6 +427,7 @@
   ----------------------------------------- */
 
   .hero-tech {
+
     margin-top: 30px;
 
     gap: 7px;
@@ -386,7 +435,9 @@
     padding-bottom: 5px;
   }
 
+
   .hero-tech span {
+
     padding: 6px 11px;
 
     font-size: 11px;
@@ -402,35 +453,61 @@
 @media (max-width: 400px) {
 
   .hero {
-    min-height: calc(100vh - 70px);
 
     padding-top: 70px;
 
     padding-bottom: 40px;
   }
 
+
   .hero-greeting {
     font-size: 15px;
   }
 
+
   .hero h1 {
+
     font-size: 40px;
 
     letter-spacing: -1.5px;
   }
 
+
   .hero-description {
+
     font-size: 14px;
 
     line-height: 1.6;
   }
 
+
   .hero-buttons {
+
     margin-top: 24px;
   }
 
+
   .hero-tech {
+
     margin-top: 25px;
+  }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-animate {
+
+    opacity: 1;
+
+    transform: none;
+
+    animation: none;
   }
 
 }
